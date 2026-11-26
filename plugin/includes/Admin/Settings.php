@@ -132,6 +132,38 @@ class Settings {
 				),
 			),
 			array(
+				'type'       => 'heading',
+				'group'      => 'storefront_look',
+				'priority'   => 0,
+				'field_data' => array(
+					'title' => __( 'Storefront look', 'subscription' ),
+				),
+			),
+			array(
+				'type'       => 'select',
+				'group'      => 'storefront_look',
+				'priority'   => 1,
+				'field_data' => array(
+					'id'          => \SpringDevs\Subscription\Frontend\Looks::LOOK_OPTION,
+					'title'       => __( 'Look', 'subscription' ),
+					'description' => __( 'How the plan choices, My Account subscription pages and cancellation screen look to customers. Fonts and text colours still come from your theme. The same looks are used by every Ashbi plugin.', 'subscription' ),
+					'options'     => \SpringDevs\Subscription\Frontend\Looks::looks(),
+					'selected'    => esc_attr( \SpringDevs\Subscription\Frontend\Looks::current_look() ),
+				),
+			),
+			array(
+				'type'       => 'input',
+				'group'      => 'storefront_look',
+				'priority'   => 2,
+				'field_data' => array(
+					'id'          => \SpringDevs\Subscription\Frontend\Looks::ACCENT_OPTION,
+					'type'        => 'color',
+					'title'       => __( 'Accent colour', 'subscription' ),
+					'description' => __( 'Used for the selected plan, buttons and focus. Text on it switches between black and white automatically for contrast.', 'subscription' ),
+					'value'       => \SpringDevs\Subscription\Frontend\Looks::current_accent(),
+				),
+			),
+			array(
 				'type'       => 'select',
 				'group'      => 'role_based_settings',
 				'priority'   => 2,
@@ -236,6 +268,25 @@ class Settings {
 			array(
 				'type'              => 'string',
 				'sanitize_callback' => 'sanitize_text_field',
+			)
+		);
+
+		register_setting(
+			'wp_subscription_settings',
+			\SpringDevs\Subscription\Frontend\Looks::LOOK_OPTION,
+			array(
+				'type'              => 'string',
+				'default'           => \SpringDevs\Subscription\Frontend\Looks::DEFAULT_LOOK,
+				'sanitize_callback' => array( \SpringDevs\Subscription\Frontend\Looks::class, 'sanitize_look' ),
+			)
+		);
+		register_setting(
+			'wp_subscription_settings',
+			\SpringDevs\Subscription\Frontend\Looks::ACCENT_OPTION,
+			array(
+				'type'              => 'string',
+				'default'           => \SpringDevs\Subscription\Frontend\Looks::DEFAULT_ACCENT,
+				'sanitize_callback' => array( \SpringDevs\Subscription\Frontend\Looks::class, 'sanitize_accent' ),
 			)
 		);
 

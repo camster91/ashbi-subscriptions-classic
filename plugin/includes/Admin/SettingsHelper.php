@@ -203,6 +203,7 @@ class SettingsHelper {
 			'role_based_settings' => 'customers',
 			'guest_checkout'      => 'customers',
 			'live_qr_settings'    => 'customers',
+			'storefront_look'     => 'customers',
 			'api_settings'        => 'advanced',
 			'health_queue'        => 'advanced',
 		);

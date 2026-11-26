@@ -1,0 +1,83 @@
+/**
+ * Ashbi storefront looks: Minimal, Editorial, Bold, Glass.
+ *
+ * Shared with every Ashbi plugin. Fonts and text colours come from the theme;
+ * these rules only set shape, depth and one accent (--ashbsub-accent, printed
+ * from the Customers settings). Every rule is a single body class plus one
+ * component class, so a theme can still override it with one rule.
+ */
+
+/* ---- Minimal (default) ---- */
+.ashbsub-look--minimal .subscrpt-buybox {
+	--subscrpt-radius: 12px;
+}
+
+/* ---- Editorial ---- */
+.ashbsub-look--editorial .subscrpt-buybox {
+	--subscrpt-radius: 0;
+	--subscrpt-selected-bg: transparent;
+}
+
+.ashbsub-look--editorial .subscrpt-buybox__card {
+	border-width: 0 0 1px;
+	border-top: 2px solid transparent;
+	box-shadow: none;
+}
+
+.ashbsub-look--editorial .subscrpt-buybox__card.is-selected,
+.ashbsub-look--editorial .subscrpt-buybox__card:focus-within {
+	border-top-color: var(--subscrpt-accent);
+	box-shadow: none;
+}
+
+.ashbsub-look--editorial .subscrpt-buybox__price {
+	font-size: 1.15em;
+}
+
+/* ---- Bold ---- */
+.ashbsub-look--bold .subscrpt-buybox {
+	--subscrpt-radius: 18px;
+}
+
+.ashbsub-look--bold .subscrpt-buybox__card.is-selected {
+	background: var(--subscrpt-accent);
+	border-color: var(--subscrpt-accent);
+	color: var(--ashbsub-on-accent, #fff);
+	--subscrpt-muted: color-mix(in srgb, var(--ashbsub-on-accent, #fff) 80%, transparent);
+	--subscrpt-line: color-mix(in srgb, var(--ashbsub-on-accent, #fff) 40%, transparent);
+}
+
+.ashbsub-look--bold .subscrpt-buybox__card.is-selected .subscrpt-buybox__term.is-active {
+	background: var(--ashbsub-on-accent, #fff);
+	border-color: var(--ashbsub-on-accent, #fff);
+	color: var(--subscrpt-accent);
+}
+
+/* ---- Glass ---- */
+.ashbsub-look--glass .subscrpt-buybox {
+	--subscrpt-radius: 18px;
+	--subscrpt-surface: color-mix(in srgb, Canvas 80%, transparent);
+	--subscrpt-line: color-mix(in srgb, Canvas 92%, currentColor 8%);
+}
+
+.ashbsub-look--glass .subscrpt-buybox__card {
+	box-shadow: 0 1px 2px rgb(0 0 0 / 0.04), 0 10px 30px rgb(0 0 0 / 0.08);
+}
+
+.ashbsub-look--glass .subscrpt-buybox__card.is-selected {
+	box-shadow: 0 0 0 2px var(--subscrpt-accent), 0 10px 30px rgb(0 0 0 / 0.08);
+}
+
+/* Visible keyboard focus in every look. */
+.subscrpt-buybox__card:focus-within {
+	outline: 3px solid #ffb568;
+	outline-offset: 3px;
+}
+
+@media (forced-colors: active) {
+	.subscrpt-buybox__card,
+	.subscrpt-buybox__card.is-selected {
+		border: 1px solid CanvasText;
+		box-shadow: none;
+	}
+}

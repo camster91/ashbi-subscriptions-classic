@@ -10,11 +10,12 @@
  */
 
 .subscrpt-buybox {
-  --subscrpt-line: #e2e4e7;
-  --subscrpt-accent: #2271b1;
-  --subscrpt-muted: #6a6f76;
-  --subscrpt-surface: #fff;
-  --subscrpt-selected-bg: #f7fbff;
+  /* Theme-aware neutrals and the shared Ashbi accent (Settings > Customers). */
+  --subscrpt-line: color-mix(in srgb, currentColor 16%, transparent);
+  --subscrpt-accent: var(--ashbsub-accent, #2457ff);
+  --subscrpt-muted: color-mix(in srgb, currentColor 68%, transparent);
+  --subscrpt-surface: transparent;
+  --subscrpt-selected-bg: color-mix(in srgb, var(--subscrpt-accent) 6%, transparent);
   --subscrpt-radius: 10px;
   display: flex;
   flex-direction: column;
@@ -39,7 +40,7 @@
 }
 
 .subscrpt-buybox__card:hover {
-  border-color: #c3c4c7;
+  border-color: color-mix(in srgb, currentColor 32%, transparent);
 }
 
 .subscrpt-buybox__card.is-selected {
@@ -141,13 +142,13 @@
 .subscrpt-buybox__term:focus-visible {
   outline: none;
   border-color: var(--subscrpt-accent);
-  box-shadow: 0 0 0 2px rgba(34, 113, 177, 0.25);
+  box-shadow: 0 0 0 2px color-mix(in srgb, var(--subscrpt-accent) 25%, transparent);
 }
 
 .subscrpt-buybox__term.is-active {
   border-color: var(--subscrpt-accent);
   background: var(--subscrpt-accent);
-  color: #fff;
+  color: var(--ashbsub-on-accent, #fff);
   font-weight: 600;
 }
 

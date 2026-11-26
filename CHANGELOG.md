@@ -3,6 +3,8 @@
 ## Unreleased
 
 - Brand: the orange accent is replaced by Ashbi cobalt (`#2457ff`) with apricot details, so the plugin matches the other Ashbi plugins. Admin screens, the customer cancellation page, the icon and the directory banner are updated. Colours only; no behaviour changes.
+- Storefront looks: Settings > Customers > Storefront look picks Minimal, Editorial, Bold or Glass and an accent colour for the plan selector, My Account and cancellation screen. Theme fonts and text colours are kept; text on the accent switches between black and white for contrast. Default: Minimal with cobalt. No markup, data or billing changes.
+- Docs: `docs/WHATS_NEW_VS_WPSUBSCRIPTION.md` lists what Ashbi added compared with the original WPSubscription 2.0.0 package.
 
 ## Unreleased — optional contact request review adapter
 

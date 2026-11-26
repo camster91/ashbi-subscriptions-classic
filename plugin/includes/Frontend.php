@@ -28,6 +28,8 @@ class Frontend {
 	 */
 	public function __construct() {
 		new \SpringDevs\Subscription\Frontend\ContractConsent();
+		// Shared Ashbi storefront looks (shape, depth and accent only).
+		new \SpringDevs\Subscription\Frontend\Looks();
 		new Product();
 		// Ashbi owns the storefront plan UI, including multi-plan selectors and.
 		// per-variation terms. It is not delegated to the legacy paid plugin.
