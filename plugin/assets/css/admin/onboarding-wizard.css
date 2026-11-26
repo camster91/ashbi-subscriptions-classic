@@ -253,7 +253,7 @@
   height: 320px;
   top: -110px;
   left: -90px;
-  background: radial-gradient(circle at 30% 30%, rgba(255, 77, 0, 0.22), transparent 70%);
+  background: radial-gradient(circle at 30% 30%, rgba(36, 87, 255, 0.22), transparent 70%);
   animation: wpsubs-welcome-float-a 13s ease-in-out infinite;
 }
 .wpsubs-welcome-bg::after {
@@ -309,7 +309,7 @@
   background: transparent;
   /* drop-shadow follows the icon's transparent shape (box-shadow would frame
      the square box and show through the transparent corners). */
-  filter: drop-shadow(0 8px 16px rgba(255, 77, 0, 0.28));
+  filter: drop-shadow(0 8px 16px rgba(36, 87, 255, 0.28));
   animation: wpsubs-welcome-float-logo 5.5s ease-in-out infinite;
 }
 @keyframes wpsubs-welcome-float-logo {
@@ -370,8 +370,8 @@
   animation-delay: 0.26s;
 }
 .wpsubs-welcome__steps li:hover {
-  border-color: var(--wpsubs-brand, #ff4d00);
-  box-shadow: 0 2px 10px rgba(255, 77, 0, 0.1);
+  border-color: var(--wpsubs-brand, #2457ff);
+  box-shadow: 0 2px 10px rgba(36, 87, 255, 0.1);
   transform: translateX(2px);
 }
 .wpsubs-welcome__num {
@@ -382,7 +382,7 @@
   width: 26px;
   height: 26px;
   border-radius: 50%;
-  background: var(--wpsubs-brand, #ff4d00);
+  background: var(--wpsubs-brand, #2457ff);
   color: #fff;
   font-size: 12px;
   font-weight: 700;
@@ -646,8 +646,8 @@
   width: 28px;
   height: 28px;
   border-radius: 6px;
-  background: var(--wpsubs-brand-light, #fff1eb);
-  color: var(--wpsubs-brand, #ff4d00);
+  background: var(--wpsubs-brand-light, #eef3ff);
+  color: var(--wpsubs-brand, #2457ff);
 }
 .wpsubs-connect-dur__icon svg {
   width: 15px;
@@ -1001,8 +1001,8 @@
   height: 44px;
   margin: 0 auto 20px;
   border-radius: 50%;
-  border: 3px solid var(--wpsubs-brand-light, #fff1eb);
-  border-top-color: var(--wpsubs-brand, #ff4d00);
+  border: 3px solid var(--wpsubs-brand-light, #eef3ff);
+  border-top-color: var(--wpsubs-brand, #2457ff);
   animation: wpsubs-finalize-spin 0.7s linear infinite;
 }
 @keyframes wpsubs-finalize-spin {
@@ -1041,7 +1041,7 @@
   color: var(--wpsubs-text, #374151);
 }
 .wpsubs-finalize-steps li.is-doing .wpsubs-finalize-steps__dot {
-  border-color: var(--wpsubs-brand, #ff4d00);
+  border-color: var(--wpsubs-brand, #2457ff);
   border-top-color: transparent;
   animation: wpsubs-finalize-spin 0.7s linear infinite;
 }
@@ -1049,8 +1049,8 @@
   color: var(--wpsubs-text, #374151);
 }
 .wpsubs-finalize-steps li.is-done .wpsubs-finalize-steps__dot {
-  border-color: var(--wpsubs-brand, #ff4d00);
-  background: var(--wpsubs-brand, #ff4d00)
+  border-color: var(--wpsubs-brand, #2457ff);
+  background: var(--wpsubs-brand, #2457ff)
     url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M3 8.5L6.5 12L13 5' stroke='%23fff' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round' fill='none'/%3E%3C/svg%3E")
     center / 11px no-repeat;
 }
@@ -1526,7 +1526,7 @@
   opacity: 0.35;
 }
 .wpsubs-p1-flow.is-active {
-  stroke: var(--wpsubs-brand, #ff4d00);
+  stroke: var(--wpsubs-brand, #2457ff);
   opacity: 0.55;
   animation: wpsubs-p1-flow 0.9s linear infinite;
 }
@@ -1604,7 +1604,7 @@
   white-space: nowrap;
 }
 .wpsubs-p1-node--plan .wpsubs-p1-node__sub {
-  color: var(--wpsubs-brand, #ff4d00);
+  color: var(--wpsubs-brand, #2457ff);
   opacity: 0.85;
 }
 
@@ -1612,12 +1612,12 @@
    they scale with the column. */
 .wpsubs-p1-node--plan {
   width: 58%;
-  border-color: var(--wpsubs-brand, #ff4d00);
-  background: var(--wpsubs-brand-light, #fff1eb);
-  color: var(--wpsubs-brand-dark, #d93f00);
+  border-color: var(--wpsubs-brand, #2457ff);
+  background: var(--wpsubs-brand-light, #eef3ff);
+  color: var(--wpsubs-brand-dark, #1744df);
 }
 .wpsubs-p1-node--plan .wpsubs-p1-node__icon {
-  background: var(--wpsubs-brand, #ff4d00);
+  background: var(--wpsubs-brand, #2457ff);
   color: #fff;
 }
 /* Durations (x3) — narrower, so tighten padding/icon to keep text room. */
@@ -1654,36 +1654,36 @@
 .wpsubs-p1-graph[data-active="plan"] .wpsubs-p1-node--plan,
 .wpsubs-p1-graph[data-active="dur"] .wpsubs-p1-node--dur:not(.wpsubs-p1-node--ghost),
 .wpsubs-p1-graph[data-active="prod"] .wpsubs-p1-node--prod:not(.wpsubs-p1-node--ghost) {
-  border-color: var(--wpsubs-brand, #ff4d00);
-  background: var(--wpsubs-brand-light, #fff1eb);
-  box-shadow: 0 0 0 3px var(--wpsubs-brand-ring, rgba(255, 77, 0, 0.22));
+  border-color: var(--wpsubs-brand, #2457ff);
+  background: var(--wpsubs-brand-light, #eef3ff);
+  box-shadow: 0 0 0 3px var(--wpsubs-brand-ring, rgba(36, 87, 255, 0.22));
   animation: wpsubs-p1-pulse 1.6s ease-in-out infinite;
 }
 /* Keep the subtitle readable on the tinted background. */
 .wpsubs-p1-graph[data-active="dur"] .wpsubs-p1-node--dur:not(.wpsubs-p1-node--ghost) .wpsubs-p1-node__sub,
 .wpsubs-p1-graph[data-active="prod"] .wpsubs-p1-node--prod:not(.wpsubs-p1-node--ghost) .wpsubs-p1-node__sub {
-  color: var(--wpsubs-brand-dark, #d93f00);
+  color: var(--wpsubs-brand-dark, #1744df);
 }
 /* Past the durations step, the set duration cards keep a static brand tint
    (no pulse) — the same way the plan card stays coloured after step 1. */
 .wpsubs-p1-graph[data-active="prod"] .wpsubs-p1-node--dur:not(.wpsubs-p1-node--ghost),
 .wpsubs-p1-graph[data-active="done"] .wpsubs-p1-node--dur:not(.wpsubs-p1-node--ghost),
 .wpsubs-p1-graph[data-active="done"] .wpsubs-p1-node--prod:not(.wpsubs-p1-node--ghost) {
-  border-color: var(--wpsubs-brand, #ff4d00);
-  background: var(--wpsubs-brand-light, #fff1eb);
+  border-color: var(--wpsubs-brand, #2457ff);
+  background: var(--wpsubs-brand-light, #eef3ff);
 }
 .wpsubs-p1-graph[data-active="prod"] .wpsubs-p1-node--dur:not(.wpsubs-p1-node--ghost) .wpsubs-p1-node__sub,
 .wpsubs-p1-graph[data-active="done"] .wpsubs-p1-node--dur:not(.wpsubs-p1-node--ghost) .wpsubs-p1-node__sub,
 .wpsubs-p1-graph[data-active="done"] .wpsubs-p1-node--prod:not(.wpsubs-p1-node--ghost) .wpsubs-p1-node__sub {
-  color: var(--wpsubs-brand-dark, #d93f00);
+  color: var(--wpsubs-brand-dark, #1744df);
 }
 @keyframes wpsubs-p1-pulse {
   0%,
   100% {
-    box-shadow: 0 0 0 3px var(--wpsubs-brand-ring, rgba(255, 77, 0, 0.22));
+    box-shadow: 0 0 0 3px var(--wpsubs-brand-ring, rgba(36, 87, 255, 0.22));
   }
   50% {
-    box-shadow: 0 0 0 5px rgba(255, 77, 0, 0.1);
+    box-shadow: 0 0 0 5px rgba(36, 87, 255, 0.1);
   }
 }
 
@@ -1693,8 +1693,8 @@
 .wpsubs-p1-node.is-zoom:not(.wpsubs-p1-node--ghost) {
   transform: scale(1.14);
   z-index: 3;
-  border-color: var(--wpsubs-brand, #ff4d00);
-  box-shadow: 0 10px 22px rgba(255, 77, 0, 0.2);
+  border-color: var(--wpsubs-brand, #2457ff);
+  box-shadow: 0 10px 22px rgba(36, 87, 255, 0.2);
   animation: none;
 }
 
@@ -1791,8 +1791,8 @@
   width: 28px;
   height: 28px;
   border-radius: 6px;
-  background: var(--wpsubs-brand-light, #fff1eb);
-  color: var(--wpsubs-brand, #ff4d00);
+  background: var(--wpsubs-brand-light, #eef3ff);
+  color: var(--wpsubs-brand, #2457ff);
 }
 .wpsubs-dur__icon svg {
   width: 15px;

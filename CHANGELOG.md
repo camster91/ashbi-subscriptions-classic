@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- Brand: the orange accent is replaced by Ashbi cobalt (`#2457ff`) with apricot details, so the plugin matches the other Ashbi plugins. Admin screens, the customer cancellation page, the icon and the directory banner are updated. Colours only; no behaviour changes.
+
 ## Unreleased — optional contact request review adapter
 
 - Add a separately installed, disabled-by-default Elementor intake review queue.

@@ -47,12 +47,12 @@
 }
 
 .wpsubs-tabs__tab[aria-selected="true"] {
-  color: var(--wpsubs-brand, #ff4d00);
-  border-bottom-color: var(--wpsubs-brand, #ff4d00);
+  color: var(--wpsubs-brand, #2457ff);
+  border-bottom-color: var(--wpsubs-brand, #2457ff);
 }
 
 .wpsubs-tabs__tab:focus-visible {
-  outline: 2px solid var(--wpsubs-brand-ring, rgba(255, 77, 0, 0.2));
+  outline: 2px solid var(--wpsubs-brand-ring, rgba(36, 87, 255, 0.2));
   outline-offset: 2px;
   border-radius: var(--wpsubs-radius-sm, 5px);
 }

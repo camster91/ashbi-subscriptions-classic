@@ -671,7 +671,7 @@ body[class*="wpsubscription_page_wp-subscription"] #wpcontent {
 }
 
 .wpsubs-vnav__item.is-active .subscrpt-int-chip__count {
-  background: var(--wpsubs-brand, #ff4d00);
+  background: var(--wpsubs-brand, #2457ff);
   color: #fff;
 }
 

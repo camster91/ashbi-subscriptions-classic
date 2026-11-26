@@ -198,7 +198,7 @@ class Plans {
 				<div class="wpsubs-modal__head" style="align-items:flex-start;">
 					<div style="display:flex;flex-direction:column;gap:8px;min-width:0;">
 						<h2 class="wpsubs-modal__title" style="display:flex;align-items:center;gap:8px;margin:0;">
-							<span class="dashicons dashicons-admin-links" style="color:var(--wpsubs-brand,#ff4d00);font-size:18px;width:18px;height:18px;line-height:1;"></span>
+							<span class="dashicons dashicons-admin-links" style="color:var(--wpsubs-brand,#2457ff);font-size:18px;width:18px;height:18px;line-height:1;"></span>
 							<?php esc_html_e( 'Generate Checkout Link', 'subscription' ); ?>
 						</h2>
 						<p style="margin:0;font-size:12.5px;line-height:1.6;color:var(--wpsubs-text-muted);">
@@ -493,7 +493,7 @@ class Plans {
 					?>
 					<div class="wpsubs-table-card" data-subscrpt-plan-card data-group-id="<?php echo esc_attr( $subscrpt_gid ); ?>" style="padding:12px 14px;">
 						<div style="display:flex;align-items:center;gap:12px;flex-wrap:wrap;">
-							<span style="flex:0 0 auto;display:inline-flex;align-items:center;justify-content:center;width:34px;height:34px;border-radius:var(--wpsubs-radius,8px);background:var(--wpsubs-brand-light,#fff1eb);color:var(--wpsubs-brand,#ff4d00);">
+							<span style="flex:0 0 auto;display:inline-flex;align-items:center;justify-content:center;width:34px;height:34px;border-radius:var(--wpsubs-radius,8px);background:var(--wpsubs-brand-light,#eef3ff);color:var(--wpsubs-brand,#2457ff);">
 								<span class="dashicons dashicons-update"></span>
 							</span>
 							<div style="flex:1 1 auto;min-width:0;display:flex;align-items:center;gap:8px;">
@@ -553,7 +553,7 @@ class Plans {
 
 		<?php if ( empty( $available ) && empty( $connected ) ) : ?>
 				<div class="wpsubs-table-card" style="padding:14px;display:flex;align-items:center;gap:12px;flex-wrap:wrap;">
-					<span style="flex:0 0 auto;display:inline-flex;align-items:center;justify-content:center;width:36px;height:36px;border-radius:var(--wpsubs-radius,8px);background:var(--wpsubs-brand-light,#fff1eb);color:var(--wpsubs-brand,#ff4d00);">
+					<span style="flex:0 0 auto;display:inline-flex;align-items:center;justify-content:center;width:36px;height:36px;border-radius:var(--wpsubs-radius,8px);background:var(--wpsubs-brand-light,#eef3ff);color:var(--wpsubs-brand,#2457ff);">
 						<span class="dashicons dashicons-admin-links"></span>
 					</span>
 					<div style="flex:1 1 auto;min-width:140px;">
@@ -568,7 +568,7 @@ class Plans {
 		<?php elseif ( ! empty( $available ) && empty( $connected ) ) : ?>
 			<div class="wpsubs-table-card" data-subscrpt-connect-card style="padding:14px;">
 				<div style="display:flex;align-items:center;gap:12px;flex-wrap:wrap;">
-					<span style="flex:0 0 auto;display:inline-flex;align-items:center;justify-content:center;width:36px;height:36px;border-radius:var(--wpsubs-radius,8px);background:var(--wpsubs-brand-light,#fff1eb);color:var(--wpsubs-brand,#ff4d00);">
+					<span style="flex:0 0 auto;display:inline-flex;align-items:center;justify-content:center;width:36px;height:36px;border-radius:var(--wpsubs-radius,8px);background:var(--wpsubs-brand-light,#eef3ff);color:var(--wpsubs-brand,#2457ff);">
 						<span class="dashicons dashicons-admin-links"></span>
 					</span>
 					<div style="flex:1 1 auto;min-width:140px;">

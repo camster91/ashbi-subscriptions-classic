@@ -49,10 +49,10 @@
      theme to recolor the modal. Brand tokens mirror admin-components (whose
      stylesheet is not loaded on the frontend). Structural overrides can also
      target the BEM classes directly (e.g. .subscrpt-feedback-modal__confirm). */
-  --subscrpt-brand: #ff4d00;
-  --subscrpt-brand-dark: #d93f00;
-  --subscrpt-brand-light: #fff1eb;
-  --subscrpt-brand-ring: rgba(255, 77, 0, 0.2);
+  --subscrpt-brand: #2457ff;
+  --subscrpt-brand-dark: #1744df;
+  --subscrpt-brand-light: #eef3ff;
+  --subscrpt-brand-ring: rgba(36, 87, 255, 0.2);
   --subscrpt-cfm-on-brand: #ffffff;
 
   --subscrpt-cfm-surface: #ffffff;

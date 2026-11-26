@@ -535,7 +535,7 @@
     badge.className = "subscrpt-wizard-step";
     badge.textContent = text;
     badge.style.cssText =
-      "font-size:11px;font-weight:600;letter-spacing:.04em;text-transform:uppercase;color:var(--wpsubs-brand,#ff4d00);margin:0 0 6px;";
+      "font-size:11px;font-weight:600;letter-spacing:.04em;text-transform:uppercase;color:var(--wpsubs-brand,#2457ff);margin:0 0 6px;";
     var parent = title.parentNode;
     if (parent && parent.classList.contains("wpsubs-modal__head")) {
       // Term modal: the title sits directly in the head (a flex row). Wrap it so

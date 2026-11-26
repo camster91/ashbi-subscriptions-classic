@@ -339,7 +339,7 @@ $subscrpt_status_labels = array(
 								</div>
 								<div style="display:flex;flex-wrap:wrap;gap:4px;">
 									<?php if ( $is_optional ) : ?>
-										<span style="display:inline-flex;align-items:center;font-size:10px;font-weight:600;padding:2px 7px;border-radius:10px;background:var(--wpsubs-brand-light,#fff1eb);color:var(--wpsubs-brand-dark,#d93f00);line-height:1.6;"><?php esc_html_e( 'Optional', 'subscription' ); ?></span>
+										<span style="display:inline-flex;align-items:center;font-size:10px;font-weight:600;padding:2px 7px;border-radius:10px;background:var(--wpsubs-brand-light,#eef3ff);color:var(--wpsubs-brand-dark,#1744df);line-height:1.6;"><?php esc_html_e( 'Optional', 'subscription' ); ?></span>
 									<?php endif; ?>
 									<?php if ( $is_beta ) : ?>
 										<span style="display:inline-flex;align-items:center;font-size:10px;font-weight:500;padding:2px 7px;border-radius:10px;background:#fff7ed;color:#c2410c;line-height:1.6;"><?php esc_html_e( 'Beta', 'subscription' ); ?></span>
@@ -454,7 +454,7 @@ $subscrpt_status_labels = array(
 								<?php if ( $category_meta['label'] || $is_optional ) : ?>
 									<div style="display:flex;flex-wrap:wrap;gap:4px;">
 										<?php if ( $is_optional ) : ?>
-											<span style="display:inline-flex;align-items:center;font-size:10px;font-weight:600;padding:2px 7px;border-radius:10px;background:var(--wpsubs-brand-light,#fff1eb);color:var(--wpsubs-brand-dark,#d93f00);line-height:1.6;"><?php esc_html_e( 'Optional', 'subscription' ); ?></span>
+											<span style="display:inline-flex;align-items:center;font-size:10px;font-weight:600;padding:2px 7px;border-radius:10px;background:var(--wpsubs-brand-light,#eef3ff);color:var(--wpsubs-brand-dark,#1744df);line-height:1.6;"><?php esc_html_e( 'Optional', 'subscription' ); ?></span>
 										<?php endif; ?>
 										<?php if ( $category_meta['label'] ) : ?>
 											<span style="display:inline-flex;align-items:center;font-size:10px;font-weight:500;padding:2px 7px;border-radius:10px;background:<?php echo esc_attr( $category_meta['bg'] ); ?>;color:<?php echo esc_attr( $category_meta['color'] ); ?>;line-height:1.6;"><?php echo esc_html( $category_meta['label'] ); ?></span>

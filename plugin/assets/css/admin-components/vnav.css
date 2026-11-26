@@ -62,22 +62,22 @@
 }
 
 .wpsubs-vnav__item:focus-visible {
-  outline: 2px solid var(--wpsubs-brand-ring, rgba(255, 77, 0, 0.2));
+  outline: 2px solid var(--wpsubs-brand-ring, rgba(36, 87, 255, 0.2));
   outline-offset: -2px;
 }
 
 .wpsubs-vnav__item.is-active {
-  border-left-color: var(--wpsubs-brand, #ff4d00);
+  border-left-color: var(--wpsubs-brand, #2457ff);
   /* Keep the accent bar edge square; only the right corners stay rounded. */
   border-top-left-radius: 0;
   border-bottom-left-radius: 0;
-  color: var(--wpsubs-brand, #ff4d00);
+  color: var(--wpsubs-brand, #2457ff);
   font-weight: 600;
 }
 
 .wpsubs-vnav__item.is-active:hover,
 .wpsubs-vnav__item.is-active:focus {
-  color: var(--wpsubs-brand, #ff4d00);
+  color: var(--wpsubs-brand, #2457ff);
 }
 
 .wpsubs-vnav__label {

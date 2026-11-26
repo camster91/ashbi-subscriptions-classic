@@ -7,10 +7,10 @@
    Design tokens
    -------------------------------------------------------------------------- */
 :root {
-  --wpsubs-brand: #ff4d00;
-  --wpsubs-brand-dark: #d93f00;
-  --wpsubs-brand-light: #fff1eb;
-  --wpsubs-brand-ring: rgba(255, 77, 0, 0.2);
+  --wpsubs-brand: #2457ff;
+  --wpsubs-brand-dark: #1744df;
+  --wpsubs-brand-light: #eef3ff;
+  --wpsubs-brand-ring: rgba(36, 87, 255, 0.2);
 
   --wpsubs-surface: #ffffff;
   --wpsubs-surface-muted: #f9fafb;

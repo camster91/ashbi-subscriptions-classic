@@ -28,16 +28,16 @@
 }
 
 /* Brand-tinted tag — deeper than the brand-light card background so it stays
-   visible on both white and selected (peach) cards. */
+   visible on both white and selected (blue-tint) cards. */
 .wpsubs-badge--brand {
-  background: #ffe3d6;
+  background: #dfe7ff;
   color: var(--wpsubs-brand-dark);
-  border-color: #ffc4ab;
+  border-color: #b9c9ff;
 }
 
 /* Grey tag for cards that already carry brand colour elsewhere (border, icon,
    tint). Deeper than --neutral, which washes out against the selected card's
-   peach background. */
+   blue-tint background. */
 .wpsubs-badge--muted {
   background: #eceef1;
   color: var(--wpsubs-text-muted);

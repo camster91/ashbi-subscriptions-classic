@@ -15,14 +15,16 @@ clear space, and use the supplied light/dark treatment without stretching.
 
 | Colour | Value | Use |
 | --- | --- | --- |
-| Ashbi orange | `#ff4d00` | Existing product accent; decorative highlights |
-| Warm ink | `#211c1a` | Body text and icon background |
-| Paper | `#fff8ed` | Background and inverse icon |
-| Muted ink | `#675750` | Secondary text on paper |
-| Arrow orange | `#ff6a2b` | Mark on warm ink |
+| Cobalt | `#2457ff` | Icon background, primary actions, accent |
+| Ink | `#192238` | Banner background, body text |
+| Paper | `#f8f9fd` | Light surfaces |
+| Slate | `#57657e` / `#c8d1e6` on ink | Secondary text |
+| Apricot | `#ffb568` | Return arrow, small accents, focus ring |
 
-Do not use white small text on the bright orange accent. Keep body text warm ink
-on paper and use labels/icons alongside colour when conveying state. The product
+Shared with every Ashbi plugin (see the Ashbi UI kit in camster91/ashbi-mega-menu).
+Earlier releases used an orange accent; it was replaced by cobalt so the family
+looks like one product line. Keep apricot decorative or on ink, never as small
+text on white, and use labels/icons alongside colour when conveying state. The product
 keeps its system UI font; artwork uses the open DejaVu Sans face with a generic
 sans-serif fallback. No webfont request or new runtime dependency is introduced.
 

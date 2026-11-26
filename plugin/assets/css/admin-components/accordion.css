@@ -32,7 +32,7 @@
 }
 
 .wpsubs-accordion__header:focus-visible {
-  outline: 2px solid var(--wpsubs-brand-ring, rgba(255, 77, 0, 0.2));
+  outline: 2px solid var(--wpsubs-brand-ring, rgba(36, 87, 255, 0.2));
   outline-offset: -2px;
 }
 
