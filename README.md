@@ -5,7 +5,7 @@ GPL-licensed WordPress.org source identified in the legal provenance record. The
 commercial policy is a $0 plugin license for everyone. Installation,
 migration, support, monitoring, and managed updates may be offered separately.
 
-See [what's new compared with WPSubscription](docs/WHATS_NEW_VS_WPSUBSCRIPTION.md).
+See [what's new compared with the original upstream package](docs/WHATS_NEW_VS_UPSTREAM.md).
 
 ## Status
 
