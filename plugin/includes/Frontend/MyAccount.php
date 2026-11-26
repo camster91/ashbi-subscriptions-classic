@@ -389,8 +389,9 @@ class MyAccount {
 	 */
 	public function enqueue_styles() {
 		wp_enqueue_style( 'subscrpt_status_css' );
-		if ( wp_style_is( Looks::HANDLE, 'registered' ) ) {
-			wp_enqueue_style( Looks::HANDLE );
+		// Shared Ashbi looks (Frontend\Looks); skipped when it is not registered.
+		if ( function_exists( 'wp_style_is' ) && wp_style_is( 'subscrpt_looks_css', 'registered' ) ) {
+			wp_enqueue_style( 'subscrpt_looks_css' );
 		}
 	}
 }

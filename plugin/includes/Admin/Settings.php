@@ -11,6 +11,13 @@
 namespace SpringDevs\Subscription\Admin;
 
 use SpringDevs\Subscription\Illuminate\RoleManagement;
+use SpringDevs\Subscription\Frontend\Looks;
+
+// Storefront look options live with the storefront code; load it when the
+// autoloader is not available (isolated fixtures).
+if ( ! class_exists( Looks::class ) ) {
+	require_once dirname( __DIR__ ) . '/Frontend/Looks.php';
+}
 
 /**
  * Class Settings
@@ -144,11 +151,11 @@ class Settings {
 				'group'      => 'storefront_look',
 				'priority'   => 1,
 				'field_data' => array(
-					'id'          => \SpringDevs\Subscription\Frontend\Looks::LOOK_OPTION,
+					'id'          => Looks::LOOK_OPTION,
 					'title'       => __( 'Look', 'subscription' ),
 					'description' => __( 'How the plan choices, My Account subscription pages and cancellation screen look to customers. Fonts and text colours still come from your theme. The same looks are used by every Ashbi plugin.', 'subscription' ),
-					'options'     => \SpringDevs\Subscription\Frontend\Looks::looks(),
-					'selected'    => esc_attr( \SpringDevs\Subscription\Frontend\Looks::current_look() ),
+					'options'     => Looks::looks(),
+					'selected'    => esc_attr( Looks::current_look() ),
 				),
 			),
 			array(
@@ -156,11 +163,11 @@ class Settings {
 				'group'      => 'storefront_look',
 				'priority'   => 2,
 				'field_data' => array(
-					'id'          => \SpringDevs\Subscription\Frontend\Looks::ACCENT_OPTION,
+					'id'          => Looks::ACCENT_OPTION,
 					'type'        => 'color',
 					'title'       => __( 'Accent colour', 'subscription' ),
 					'description' => __( 'Used for the selected plan, buttons and focus. Text on it switches between black and white automatically for contrast.', 'subscription' ),
-					'value'       => \SpringDevs\Subscription\Frontend\Looks::current_accent(),
+					'value'       => Looks::current_accent(),
 				),
 			),
 			array(
@@ -273,20 +280,20 @@ class Settings {
 
 		register_setting(
 			'wp_subscription_settings',
-			\SpringDevs\Subscription\Frontend\Looks::LOOK_OPTION,
+			Looks::LOOK_OPTION,
 			array(
 				'type'              => 'string',
-				'default'           => \SpringDevs\Subscription\Frontend\Looks::DEFAULT_LOOK,
-				'sanitize_callback' => array( \SpringDevs\Subscription\Frontend\Looks::class, 'sanitize_look' ),
+				'default'           => Looks::DEFAULT_LOOK,
+				'sanitize_callback' => array( Looks::class, 'sanitize_look' ),
 			)
 		);
 		register_setting(
 			'wp_subscription_settings',
-			\SpringDevs\Subscription\Frontend\Looks::ACCENT_OPTION,
+			Looks::ACCENT_OPTION,
 			array(
 				'type'              => 'string',
-				'default'           => \SpringDevs\Subscription\Frontend\Looks::DEFAULT_ACCENT,
-				'sanitize_callback' => array( \SpringDevs\Subscription\Frontend\Looks::class, 'sanitize_accent' ),
+				'default'           => Looks::DEFAULT_ACCENT,
+				'sanitize_callback' => array( Looks::class, 'sanitize_accent' ),
 			)
 		);
 

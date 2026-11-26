@@ -112,7 +112,7 @@ class Plans {
 		wp_enqueue_style(
 			'subscrpt_plans_selector_css',
 			SUBSCRPT_ASSETS . '/css/frontend/plans.css',
-			array( Looks::HANDLE ),
+			( function_exists( 'wp_style_is' ) && wp_style_is( 'subscrpt_looks_css', 'registered' ) ? array( 'subscrpt_looks_css' ) : array() ),
 			SUBSCRPT_VERSION
 		);
 

@@ -302,7 +302,7 @@ class Cancellation {
 			return;
 		}
 
-		wp_enqueue_style( 'subscrpt_cancellation_css', SUBSCRPT_ASSETS . '/css/cancellation.css', wp_style_is( \SpringDevs\Subscription\Frontend\Looks::HANDLE, 'registered' ) ? array( \SpringDevs\Subscription\Frontend\Looks::HANDLE ) : array(), SUBSCRPT_VERSION );
+		wp_enqueue_style( 'subscrpt_cancellation_css', SUBSCRPT_ASSETS . '/css/cancellation.css', function_exists( 'wp_style_is' ) && wp_style_is( 'subscrpt_looks_css', 'registered' ) ? array( 'subscrpt_looks_css' ) : array(), SUBSCRPT_VERSION );
 		wp_enqueue_script( 'subscrpt_cancellation_feedback', SUBSCRPT_ASSETS . '/js/frontend/cancellation-feedback.js', array(), SUBSCRPT_VERSION, true );
 		wp_localize_script(
 			'subscrpt_cancellation_feedback',
@@ -993,7 +993,7 @@ class Cancellation {
 			$cancel_at = (int) get_post_meta( $subscription_id, '_subscrpt_next_date', true );
 		}
 
-		wp_enqueue_style( 'subscrpt_cancellation_css', SUBSCRPT_ASSETS . '/css/cancellation.css', wp_style_is( \SpringDevs\Subscription\Frontend\Looks::HANDLE, 'registered' ) ? array( \SpringDevs\Subscription\Frontend\Looks::HANDLE ) : array(), SUBSCRPT_VERSION );
+		wp_enqueue_style( 'subscrpt_cancellation_css', SUBSCRPT_ASSETS . '/css/cancellation.css', function_exists( 'wp_style_is' ) && wp_style_is( 'subscrpt_looks_css', 'registered' ) ? array( 'subscrpt_looks_css' ) : array(), SUBSCRPT_VERSION );
 		wc_get_template(
 			'myaccount/cancellation-notice.php',
 			array( 'receipt_state' => $receipt['state'], 'cancel_at' => $cancel_at, 'subscription_status' => $status ),

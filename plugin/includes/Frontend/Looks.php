@@ -1,4 +1,4 @@
-<?php
+<?php // phpcs:ignore WordPress.Files.FileName.NotHyphenatedLowercase,WordPress.Files.FileName.InvalidClassFileName -- PSR-4 class file, like the rest of includes/.
 /**
  * Storefront looks shared by every Ashbi plugin.
  *
